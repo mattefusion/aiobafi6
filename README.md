@@ -1,4 +1,4 @@
-# transhealth
+# decider
 
 This tool makes it simple to create WireGuard configs for NordVPN and fetch proxy servers from the NordVPN API. Choose from Python, Go, Rust, Node.js, Ruby, or a web app version.  
 
